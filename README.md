@@ -2,7 +2,11 @@
 
 [中文试玩](https://mynameisspiderman266-stack.github.io/class-clash-play/?lang=zh)　·　[Play in English](https://mynameisspiderman266-stack.github.io/class-clash-play/?lang=en)
 
-悠悠游戏铺 / YoYo Game Lab · WebGL 0.3
+悠悠游戏铺 / YoYo Game Lab · WebGL 0.4 C
+
+**打击反馈试玩**　选择「自由训练」，用陆驰对战沈砚。按 U 试冲肩，再按 R 复位、T 切换到格挡陪练，重新按 U 看格挡。靠近后按 K 破防。暂停菜单可分别切换推镜、打击特效、轨迹和音效。默认沿用原版续招，也可试试「接触后续招」。
+
+**Combat feedback demo**　Choose Training with Lu Chi against Shen Yan. Press U for a shoulder rush. Press R to reset, then T to switch to a guarding partner and U to try the rush again. Move in and press K to break her guard. Pause to toggle camera zoom, hit effects, trails or sound. Combos use the original rules by default. Choose Contact only to try linking attacks only after a hit or block.
 
 从首页进入「三人动作演示」，点头像或按 1、2、3 切换陆驰、沈砚和顾衡。选好角色后点「进入训练」，按 U 体验冲肩、横墨成风或三点定界，按 I 体验奥义。手机请横屏，左手移动，右手出招。首页和暂停菜单可切换中英文。
 
