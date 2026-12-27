@@ -2,11 +2,11 @@
 
 [中文试玩](https://mynameisspiderman266-stack.github.io/class-clash-play/?lang=zh)　·　[Play in English](https://mynameisspiderman266-stack.github.io/class-clash-play/?lang=en)
 
-悠悠游戏铺 / YoYo Game Lab · WebGL 0.2
+悠悠游戏铺 / YoYo Game Lab · WebGL 0.3
 
-三位老师争一节课。自由训练中选体育老师陆驰，按 U 冲肩，靠近后连按三次 J。按 I 体验飞踢。手机请横屏，左手移动，右手出招。首页和暂停菜单可切换中英文。
+从首页进入「三人动作演示」，点头像或按 1、2、3 切换陆驰、沈砚和顾衡。选好角色后点「进入训练」，按 U 体验冲肩、横墨成风或三点定界，按 I 体验奥义。手机请横屏，左手移动，右手出招。首页和暂停菜单可切换中英文。
 
-Three teachers. One class. Pick Lu Chi in Training, press U to rush in, then tap J three times at close range. Press I to try the Meteor Kick. On mobile, turn your device sideways. Move with the left stick and use the action buttons on the right. Change language on the home screen or in the pause menu.
+Open Move previews and use the portraits or keys 1–3 to switch between Lu Chi, Shen Yan and Gu Heng. Choose Try in training, then press U for a skill or I for an ultimate. On mobile, turn your device sideways. Move with the left stick and use the action buttons on the right. Change language on the home screen or in the pause menu.
 
 | 中文 | English | Keyboard |
 | --- | --- | --- |
