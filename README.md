@@ -2,7 +2,11 @@
 
 [中文试玩](https://mynameisspiderman266-stack.github.io/class-clash-play/?lang=zh)　·　[Play in English](https://mynameisspiderman266-stack.github.io/class-clash-play/?lang=en)
 
-悠悠游戏铺 / YoYo Game Lab · WebGL 0.4 C
+悠悠游戏铺 / YoYo Game Lab · WebGL 0.4 C+
+
+**手机横屏**　场景随可用屏幕铺开，按键避开屏幕开孔和底部手势区。战斗中转为竖屏会暂停。iPhone 上可在 Safari 点「共享」→「添加到主屏幕」，打开「作为网页 App 打开」。陆驰对沈砚的训练和对决已加强命中停顿、受击动作与落地声。
+
+**Mobile landscape**　The game fills the available viewport and keeps controls clear of screen cutouts and the home indicator. Turning the phone upright pauses a fight. On iPhone, use Share → Add to Home Screen in Safari and enable Open as Web App. Lu Chi’s hits against Shen Yan now have revised hit stops, reactions and landing sounds in training and duels.
 
 **打击反馈试玩**　选择「自由训练」，用陆驰对战沈砚。按 U 试冲肩，再按 R 复位、T 切换到格挡陪练，重新按 U 看格挡。靠近后按 K 破防。暂停菜单可分别切换推镜、打击特效、轨迹和音效。默认沿用原版续招，也可试试「接触后续招」。
 
